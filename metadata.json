@@ -1,0 +1,5 @@
+{
+  "name": "Lunch Picker",
+  "description": "Randomly select a lunch spot based on your location and preferences without using Google APIs.",
+  "requestFramePermissions": ["geolocation"]
+}
